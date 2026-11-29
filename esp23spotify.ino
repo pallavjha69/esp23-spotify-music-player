@@ -9,7 +9,7 @@
 #include <TJpg_Decoder.h>
 #include <base64.h>
 
-// ================= YOUR SETTINGS =================
+// ================= USER SETTINGS =================
 const char* WIFI_SSID = "enter wifi ssid";
 const char* WIFI_PASS = "enter wifi password";
 
